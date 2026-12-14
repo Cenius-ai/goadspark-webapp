@@ -1,0 +1,6 @@
+# Goadspark runs on the Python standard library only (Python 3.9+): goadspark.py
+# imports nothing outside the stdlib, so there are no runtime dependencies.
+#
+# pytest is the only install-time dependency, and it is needed solely by the
+# test suite in tests/. Nothing here is fetched at run time.
+pytest>=8.0

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "goadspark"
+version = "1.0.0"
+description = "Draft ox goad length and balance estimator, team pair log with stamina flags, and yoke wear inspection schedule."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+goadspark = "goadspark:main"
+
+[tool.setuptools]
+py-modules = ["goadspark"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
