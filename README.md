@@ -87,7 +87,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-Everything runs out of the box: a Full-stack app codebase (22 files). Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. Top-level layout: `tests/`. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
+Everything runs out of the box: a Full-stack app codebase (13 files). Dependency management and data seeding are both handled by `./install.sh` — run it once, then start the server. Top-level layout: `tests/`. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
